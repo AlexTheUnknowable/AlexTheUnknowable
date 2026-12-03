@@ -13,13 +13,13 @@ Here are some ideas to get you started:
 - ⚡ Fun fact: ...
 -->
 
-# Hi! I'm Alex :wave:
+# Hi! I'm Alex
 
 <!--## About Me 
 im gonna finish this later lol
 <br> <br>-->
 
-## :toolbox: Skills 
+## Skills 
 
 #### Object-Oriented Programming:
 
